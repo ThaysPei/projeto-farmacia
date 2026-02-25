@@ -30,7 +30,7 @@ export function FormularioCategoria() {
     })
   }
 
-  // 🔎 Se existir id → buscar categoria
+
   useEffect(() => {
     if (id !== undefined) {
       buscar(`/categorias/${id}`, setCategoria)
